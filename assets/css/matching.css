@@ -1,0 +1,36 @@
+.matching-section { padding-block: clamp(24px, 5vw, 56px); }
+.matching-panel { scroll-margin-top: 92px; }
+.matching-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 16px;
+}
+.matching-fields label { display: block; margin-bottom: 6px; font-weight: 700; }
+.matching-fields select {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 38px 10px 14px;
+  border: 1px solid var(--green);
+  border-radius: 12px;
+  background-color: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.matching-fields select:focus-visible {
+  outline: 2px solid var(--green-dark);
+  outline-offset: 3px;
+}
+.matching-note { margin: 16px 0; color: var(--muted); }
+.matching-links {
+  max-width: 780px;
+  margin: 20px auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+.matching-links a {
+  padding-block: 8px;
+  color: var(--green-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
